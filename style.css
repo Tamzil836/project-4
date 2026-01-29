@@ -1,0 +1,25 @@
+p{
+    background-color: black;
+    color: magenta;
+    font-size: 20px ;
+    font-weight: bold;
+    text-align: center;
+}
+
+body {
+    background-image:url(/Neontorn.png);
+    color: violet;
+}
+
+#para2 {
+   text-align: center;
+   color: cyan;
+   font-weight: bold;
+}
+
+#tanya {
+    text-align: left;
+    color: greenyellow;
+    font-weight: bold;
+  }
+  
